@@ -1,0 +1,61 @@
+#Creando un diccionario 
+
+elementos = { 'hidrogeno': 1, 'helio': 2, 'carbon': 6 } 
+
+ 
+
+for llave, valor in elementos.items(): 
+    print(llave, "=",valor) 
+
+ 
+
+ 
+
+#Obteniendo sólo las llaves 
+
+for llave in elementos. keys () : 
+    print (llave) 
+
+ 
+
+#Obteniendo sólo los valores 
+
+for valor in elementos.values(): 
+    print (valor) 
+
+ 
+
+#Si se necesita iterar utilizando un índice 
+for idx, x in enumerate (elementos) : 
+    print ("El indice es: {} y el elemento: {}". format (idx, x)) 
+
+ 
+
+ 
+
+def cuenta_idiom (limite): 
+    for i in range (limite, 0, -1): 
+        print (i) 
+    else: #Corresponde al for, NO al IF 
+        print ("Cuenta finalizada") 
+
+ 
+
+cuenta_idiom (5) 
+
+ 
+
+#Se rompe el ciclo y la sentencia else del for no se ejecuta 
+
+def cuenta_idiomv2 (limite) : 
+    for i in range (limite, 0, -1): 
+        print (i) 
+        if i ==3: 
+            break #se rompe el ciclo 
+
+    else: #Corresponde al FOR, NO al IF 
+        print ("Cuenta finalizada") 
+
+ 
+
+cuenta_idiomv2 (5) 
